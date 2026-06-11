@@ -1,2 +1,11 @@
-# AI_Startup_Validator
-🚀 AI Startup Idea Validator is a Generative AI-powered web application that helps entrepreneurs evaluate startup ideas through market analysis, competitor research, SWOT analysis, revenue model recommendations, MVP planning, and investor pitch generation. Built with React.js, FastAPI, Gemini AI, and MongoDB.
+
+  # AI Startup Validator App Design
+
+  This is a code bundle for AI Startup Validator App Design. The original project is available at https://www.figma.com/design/uw7R7NOIdiFAOmy6T8Qi5e/AI-Startup-Validator-App-Design.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
